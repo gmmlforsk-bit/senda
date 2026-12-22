@@ -2,9 +2,9 @@
 
 一个人用的 Android 背单词应用。选一本词书，戴上耳机，一次背十个。
 
-**[下载 Senda 5.9 安卓安装包（约 232 MiB）](https://github.com/gmmlforsk-bit/senda/releases/download/v5.9/Senda-5.9.apk)** · [查看发布记录](https://github.com/gmmlforsk-bit/senda/releases)
+**[查看 Android 发布列表](https://github.com/gmmlforsk-bit/senda/releases)**
 
-如果在应用内点不开，请复制链接到系统浏览器。发布页的 Assets 下选择以 .apk 结尾的文件即可。
+若列表为空，说明安装包还未发布。发布后请展开 Assets，选择以 .apk 结尾的文件。
 
 ## 从第一组开始
 
